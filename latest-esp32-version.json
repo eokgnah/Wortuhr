@@ -1,5 +1,5 @@
 {
-  "version": "Wortuhr_esp32_20260825",
-  "firmware_url": "https://eokgnah.github.io/Wortuhr/Wortuhr_esp32_20260825.ino.bin",
-  "release_notes": "Online-Update Check mit 'one Klick Update'"
+  "version": "Wortuhr_esp32_20261211",
+  "firmware_url": "https://eokgnah.github.io/Wortuhr/Wortuhr_esp32_20261211.ino.bin",
+  "release_notes": "minor updates"
 }
