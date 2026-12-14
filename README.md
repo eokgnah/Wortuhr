@@ -15,6 +15,7 @@ Zifferblatt- / Faceplate-Generator: <a href="https://eokgnah.github.io/Wortuhr/w
 * mDNS <a href="http://wortuhr.local"> http://wortuhr.local </a>
 
 # Changelog
+* v20261214r2 - Farbformular korrigiert, Sprachtexte repariert, Navigation stabilisiert, speicherschonende HTML-Ausgabe.
 * v20261211 - WLAN-Reconnect, NTP-Überwachung und dauerhafte Fehlerprotokollierung
 * v20261107 - ESP8266 div. bugfixes
 * v20260824 - ESP8266 SK6812 nutzt nun alle 4 bytes RGBW um bei Bedarf die Helligkeit noch weiter zu boosten - End of Life
